@@ -1,0 +1,35 @@
+{
+  "slug": "letter-reversal-b-d",
+  "category": "Reading & Writing",
+  "title": "Why Children Reverse b/d or Read Slowly — What to Do Instead of Scolding",
+  "hi_title": "बच्चा b और d उल्टा क्यों लिखता है या धीरे क्यों पढ़ता है?",
+  "meta_description": "Practical, non-clinical guide for parents and teachers when a student reverses letters like b/d, skips words, or avoids reading aloud. Bilingual English & Hindi tips.",
+  "keywords": ["letter reversal", "b d confusion", "slow reading child", "dyslexia awareness India"],
+  "summary": "Letter reversals in early school years are common, and persistent struggles past age 7–8 often reflect reading-processing effort — never laziness or stubbornness.",
+  "hi_summary": "छोटी उम्र में अक्षर उल्टे लिखना सामान्य है। अगर 7–8 साल के बाद भी यह लगातार रहे, तो यह आलस नहीं बल्कि पढ़ने और ध्वनि जोड़ने में होने वाली कठिनाई हो सकती है।",
+  "myth": "He flips b/d and skips lines because he isn't paying attention.",
+  "reality": "Brains process symmetrical shapes before learning that mirror-image letters mean completely different sounds. Some bright students need structured phonics and visual anchors.",
+  "steps": [
+    "Rule out eyesight or eye-tracking fatigue with an optometrist or pediatrician first.",
+    "Try a calm 10-minute paired reading routine: you read one line, the child reads one line — no stopwatch.",
+    "Use physical memory cues (like the 'bed' hand trick for b/d or tracing letters on sand/textured paper).",
+    "Test understanding orally so reading speed never hides how smart the child truly is."
+  ],
+  "hi_steps": [
+    "सबसे पहले आँख के डॉक्टर से नज़र और फोकस की जाँच कराएँ।",
+    "रोज़ 10 मिनट बिना जल्दबाज़ी साथ बैठकर बारी-बारी (एक लाइन आप, एक बच्चा) पढ़ें।",
+    "हाथ के संकेत या रेत/कागज़ पर उँगली से अक्षर बनाकर याद कराने की कोशिश करें।",
+    "समझ जाँचने के लिए बोलकर सवाल पूछें ताकि धीमी रीडिंग बच्चे की समझदारी न छुपाए।"
+  ],
+  "faqs": [
+    {
+      "q": "Is reversing b and d always Dyslexia?",
+      "a": "No. Many children reverse letters until around age 7. Only a qualified clinical or rehabilitation psychologist can formally evaluate persistent reading difficulties."
+    },
+    {
+      "q": "Should I make my child write the reversed letter 50 times?",
+      "a": "No. Repetitive punishment builds shame and hand fatigue without fixing sound-letter mapping. Short multisensory practice works much better."
+    }
+  ],
+  "related_tool": { "label": "Try Reading Ease Studio", "href": "../reader.html" }
+}

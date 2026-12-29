@@ -1,0 +1,47 @@
+name: Submit a Classroom Tip, Myth, or Translation
+description: Contribute without writing any code! Share an anonymized pattern, helpful tip, or translation.
+title: "[Community Tip]: "
+labels: ["community-tip", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping students! **Never include a real child's name, photo, school, or private family details.**
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: What would you like to add?
+      options:
+        - Everyday myth vs reality (parent/teacher awareness)
+        - Practical classroom or home tip (zero-cost)
+        - New guide topic suggestion
+        - Regional language translation (Bengali, Marathi, Tamil, Telugu, etc.)
+        - Verified helpline or legal resource (official URL required)
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your perspective (optional)
+      options:
+        - Parent / Guardian
+        - Teacher / Educator
+        - School Counselor / Psychologist / Pediatrician
+        - Former Student / Adult Learner
+        - Translator / Developer
+  - type: textarea
+    id: content_en
+    attributes:
+      label: Your tip, myth/reality, or suggestion (English)
+      placeholder: Keep language empathetic, practical, and non-diagnostic.
+    validations:
+      required: true
+  - type: textarea
+    id: content_local
+    attributes:
+      label: Same idea in Hindi or your regional language (optional)
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source URL (required only for helplines, statistics, or laws)
+      placeholder: https://...

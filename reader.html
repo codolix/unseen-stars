@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reading Ease Studio — Free Dyslexia-Friendly Reader (EN/HI) | Unseen Stars</title>
+  <meta name="description" content="Free, offline-capable, privacy-first reading tool for students. Adjust spacing, soft color tints, interactive reading ruler, and built-in read-aloud speech for any English or Hindi text." />
+  <link rel="canonical" href="https://codolix.github.io/unseen-stars/reader.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Reading Ease Studio — Free Student Reading Aid" />
+  <meta property="og:description" content="Paste any textbook paragraph in English or Hindi. Customize spacing, color tints, reading ruler, and read-aloud speed privately in your browser." />
+  <meta property="og:url" content="https://codolix.github.io/unseen-stars/reader.html" />
+  <meta property="og:image" content="https://codolix.github.io/unseen-stars/assets/og-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Reading Ease Studio — Unseen Stars",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en", "hi"],
+    "url": "https://codolix.github.io/unseen-stars/reader.html",
+    "description": "Privacy-first browser tool adding customizable spacing, color overlays, reading ruler, and read-aloud speech to any English or Hindi homework text."
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="var(--brand)"/>
+          <path d="M32 11 L37.2 26.8 L53 32 L37.2 37.2 L32 53 L26.8 37.2 L11 32 L26.8 26.8 Z" fill="var(--star)"/>
+        </svg>
+        <span>Unseen Stars</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./reader.html" aria-current="page">Reading Studio</a></li>
+          <li><a href="./letter.html">Letter Builder</a></li>
+          <li><a href="./guides/index.html">Guides</a></li>
+          <li><a href="./index.html#helplines">Helplines</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Sample text language">
+          <button type="button" id="sample-en" class="lang-btn" aria-pressed="true">EN</button>
+          <button type="button" id="sample-hi" class="lang-btn" aria-pressed="false" lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Reading Ease Studio</h1>
+        <p class="section-sub">
+          Paste any homework paragraph, story, or notes below. Everything stays 100% private in your browser — no text is ever uploaded or saved.
+        </p>
+      </div>
+
+      <div class="studio-layout">
+        <aside class="studio-controls" aria-label="Reading display settings">
+          <div class="control-block">
+            <label for="reader-input">Paste text to read calmly</label>
+            <textarea id="reader-input" rows="5" placeholder="Paste an English or Hindi paragraph here..."></textarea>
+          </div>
+
+          <div class="control-block">
+            <label for="font-size">Text size: <span id="val-font-size">22px</span></label>
+            <input type="range" id="font-size" min="16" max="34" step="1" value="22" />
+          </div>
+
+          <div class="control-block">
+            <label for="letter-spacing">Letter spacing: <span id="val-letter-spacing">0.04em</span></label>
+            <input type="range" id="letter-spacing" min="0" max="0.16" step="0.01" value="0.04" />
+          </div>
+
+          <div class="control-block">
+            <label for="word-spacing">Word spacing: <span id="val-word-spacing">0.12em</span></label>
+            <input type="range" id="word-spacing" min="0" max="0.45" step="0.03" value="0.12" />
+          </div>
+
+          <div class="control-block">
+            <label for="line-height">Line height: <span id="val-line-height">1.95</span></label>
+            <input type="range" id="line-height" min="1.4" max="2.6" step="0.05" value="1.95" />
+          </div>
+
+          <fieldset class="compact-fieldset control-block">
+            <legend>Soft paper tint (reduces glare)</legend>
+            <div class="tint-row">
+              <button type="button" class="tint-btn" data-tint="ivory" aria-pressed="true" style="--sw:#FAF6EC">Ivory</button>
+              <button type="button" class="tint-btn" data-tint="peach" aria-pressed="false" style="--sw:#FCEEE3">Peach</button>
+              <button type="button" class="tint-btn" data-tint="sage" aria-pressed="false" style="--sw:#EAF3EC">Sage</button>
+              <button type="button" class="tint-btn" data-tint="sky" aria-pressed="false" style="--sw:#E8F1F8">Sky</button>
+              <button type="button" class="tint-btn" data-tint="slate" aria-pressed="false" style="--sw:#18222E;color:#F2F5F7">Dark</button>
+            </div>
+          </fieldset>
+
+          <div class="toggle-group">
+            <label class="check-row">
+              <input type="checkbox" id="toggle-ruler" checked />
+              <span>Line-focus reading ruler</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="toggle-bionic" />
+              <span>Bold word starts (anchor reading)</span>
+            </label>
+          </div>
+
+          <div class="control-block speech-box">
+            <label for="speech-rate">Read aloud speed: <span id="val-speech-rate">0.85×</span></label>
+            <input type="range" id="speech-rate" min="0.55" max="1.25" step="0.05" value="0.85" />
+            <div class="speech-buttons">
+              <button type="button" id="btn-speak" class="btn btn-primary btn-sm">Read aloud</button>
+              <button type="button" id="btn-stop-speak" class="btn btn-secondary btn-sm">Stop</button>
+            </div>
+            <p id="speech-status" class="speech-status" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section class="studio-stage tint-ivory" id="reader-stage" aria-label="Formatted reading surface">
+          <div id="reading-ruler" class="reading-ruler" aria-hidden="true"></div>
+          <div id="reader-output" class="reader-output" tabindex="0"></div>
+          <p class="stage-hint">Move your pointer, tap, or use ↑ / ↓ arrow keys while focused to slide the reading ruler.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Unseen Stars</strong>
+        <p class="footer-copy">100% browser-local reading aid · No tracking or uploads</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./letter.html">Letter Builder</a>
+        <a href="./guides/index.html">Guides</a>
+        <a href="https://github.com/codolix/unseen-stars" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./reader.js" defer></script>
+</body>
+</html>

@@ -5,12 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Unseen Stars — See the struggle before the scolding</title>
   <meta name="description" content="An open-source, privacy-first bilingual (English &amp; Hindi) awareness toolkit helping parents and teachers understand unseen learning, sensory, and emotional challenges in students before frustration turns into punishment." />
+  <link rel="canonical" href="https://codolix.github.io/unseen-stars/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Unseen Stars — See the struggle before the scolding" />
+  <meta property="og:description" content="Free, offline-capable EN/HI tools for parents and teachers: dyslexia-friendly Reading Studio, Parent-to-Teacher Letter Builder, Observation Check-in, and verified guides." />
+  <meta property="og:url" content="https://codolix.github.io/unseen-stars/" />
+  <meta property="og:image" content="https://codolix.github.io/unseen-stars/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#1F5E6B" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Unseen Stars",
+    "url": "https://codolix.github.io/unseen-stars/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en", "hi"],
+    "description": "Open-source, privacy-first bilingual awareness toolkit helping parents and teachers support students facing unseen reading, writing, math, focus, or emotional struggles."
+  }
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
@@ -28,10 +48,10 @@
 
       <nav class="primary-nav" aria-label="Primary">
         <ul>
-          <li><a href="#understand" data-i18n="nav_understand">Understand</a></li>
+          <li><a href="./reader.html">Reading Studio</a></li>
+          <li><a href="./letter.html">Letter Builder</a></li>
+          <li><a href="./guides/index.html">Guides</a></li>
           <li><a href="#check-in" data-i18n="nav_checkin">Check-in</a></li>
-          <li><a href="#reframe" data-i18n="nav_reframe">Reframe</a></li>
-          <li><a href="#toolkit" data-i18n="nav_toolkit">Toolkit</a></li>
           <li><a href="#helplines" data-i18n="nav_helplines">Helplines</a></li>
         </ul>
       </nav>
@@ -57,24 +77,41 @@
   <main id="main-content" tabindex="-1">
     <!-- Hero -->
     <section id="top" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 data-i18n="hero_title">See the struggle before the scolding.</h1>
-          <p class="hero-lead" data-i18n="hero_lead">
-            When a child falls behind in reading, writing, numbers, or focus, it is rarely laziness. Unseen Stars is an open-source, private guide helping parents and teachers spot unseen challenges with empathy — before frustration turns into punishment.
-          </p>
-          <div class="hero-actions">
-            <a href="#check-in" class="btn btn-primary" data-i18n="hero_cta_primary">Start 3-minute check-in</a>
-            <a href="#understand" class="btn btn-secondary" data-i18n="hero_cta_secondary">Explore hidden signs</a>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 data-i18n="hero_title">See the struggle before the scolding.</h1>
+            <p class="hero-lead" data-i18n="hero_lead">
+              When a child falls behind in reading, writing, numbers, or focus, it is rarely laziness. Unseen Stars is an open-source, private guide helping parents and teachers spot unseen challenges with empathy — before frustration turns into punishment.
+            </p>
+            <div class="hero-actions">
+              <a href="#check-in" class="btn btn-primary" data-i18n="hero_cta_primary">Start 3-minute check-in</a>
+              <a href="./reader.html" class="btn btn-secondary">Open Reading Studio</a>
+            </div>
+            <p class="trust-note">
+              <span data-i18n="trust_line">100% private in your browser · No accounts or tracking · Educational awareness, not a diagnosis</span>
+              <button type="button" class="inline-link" id="open-safety-modal" data-i18n="trust_more">Read safety note</button>
+            </p>
           </div>
-          <p class="trust-note">
-            <span data-i18n="trust_line">100% private in your browser · No accounts or tracking · Educational awareness, not a diagnosis</span>
-            <button type="button" class="inline-link" id="open-safety-modal" data-i18n="trust_more">Read safety note</button>
-          </p>
+          <figure class="hero-visual">
+            <img src="./assets/hero-illustration.svg" width="560" height="440" alt="Open notebook releasing paper stars under a calm twilight sky" />
+          </figure>
         </div>
-        <figure class="hero-visual">
-          <img src="./assets/hero-illustration.svg" width="560" height="440" alt="Open notebook releasing paper stars under a calm twilight sky" />
-        </figure>
+
+        <div class="tools-strip" aria-label="Standalone free tools">
+          <a href="./reader.html" class="tool-tile">
+            <strong>Reading Ease Studio →</strong>
+            <span>Paste any EN/HI textbook paragraph for custom spacing, warm color tints, reading ruler &amp; Read Aloud speech.</span>
+          </a>
+          <a href="./letter.html" class="tool-tile">
+            <strong>Parent-to-Teacher Letter Builder →</strong>
+            <span>Draft a calm, respectful note for teachers, counselors, or family — ready for WhatsApp or printing.</span>
+          </a>
+          <a href="./guides/index.html" class="tool-tile">
+            <strong>Open Bilingual Guides →</strong>
+            <span>Plain-language guides on b/d reversal, handwriting pain, math struggles, exam fear &amp; RPwD Act 2016.</span>
+          </a>
+        </div>
       </div>
     </section>
 

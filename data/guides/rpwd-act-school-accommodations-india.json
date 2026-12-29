@@ -1,0 +1,35 @@
+{
+  "slug": "rpwd-act-school-accommodations-india",
+  "category": "Rights & Support (India)",
+  "title": "RPwD Act 2016 & Specific Learning Disabilities (SLD) — Plain Guide for Parents",
+  "hi_title": "RPwD Act 2016 और SLD: भारत में माता-पिता के लिए सरल गाइड",
+  "meta_description": "Plain-language awareness summary of how India's Rights of Persons with Disabilities Act 2016 recognizes Dyslexia, Dysgraphia, and Dyscalculia for inclusive school support.",
+  "keywords": ["RPwD Act 2016 SLD", "dyslexia exam concessions India", "CBSE learning disability extra time", "SLD certification India"],
+  "summary": "Under India's Rights of Persons with Disabilities (RPwD) Act, 2016, Specific Learning Disabilities — including Dyslexia, Dysgraphia, and Dyscalculia — are recognized among 21 specified disabilities.",
+  "hi_summary": "भारत के RPwD Act, 2016 के तहत Specific Learning Disabilities (Dyslexia, Dysgraphia और Dyscalculia) को आधिकारिक रूप से मान्यता दी गई है ताकि बच्चों को स्कूल व परीक्षा में सहारा मिल सके।",
+  "myth": "Learning disabilities aren't recognized in Indian schools, so students just have to suffer through exams.",
+  "reality": "Indian law and education policy (NEP 2020 alongside RPwD Act 2016) promote inclusive classrooms, reasonable accommodations, and board-level exam concessions for eligible students.",
+  "steps": [
+    "Begin with a pediatrician ruling out eyesight, hearing, and general health concerns.",
+    "Request a formal psychological/educational assessment through a qualified clinical or rehabilitation psychologist.",
+    "Certification under RPwD guidelines is issued by authorized government medical authorities (commonly age 8+, with periodic reassessment).",
+    "Ask your school board (CBSE, ICSE, or State Board) for the latest circular detailing exact documentation and eligible concessions (such as extra time or scribe support)."
+  ],
+  "hi_steps": [
+    "सबसे पहले बाल रोग विशेषज्ञ से आँख, कान और सामान्य स्वास्थ्य की जाँच कराएँ।",
+    "प्रमाणित क्लीनिकल या रिहैबिलिटेशन साइकोलॉजिस्ट से औपचारिक मूल्यांकन कराएँ।",
+    "सरकारी चिकित्सा प्राधिकरण द्वारा RPwD दिशानिर्देशों के तहत प्रमाणपत्र जारी किया जाता है (सामान्यतः 8 वर्ष या उससे ऊपर)।",
+    "अपने स्कूल बोर्ड (CBSE, ICSE या स्टेट बोर्ड) के ताज़ा सर्कुलर में आवश्यक दस्तावेज़ और रियायतों (जैसे अतिरिक्त समय या लेखक सहायता) की जाँच करें।"
+  ],
+  "faqs": [
+    {
+      "q": "Can Unseen Stars issue an SLD certificate or diagnosis?",
+      "a": "No. Unseen Stars is strictly a free educational awareness toolkit. Only qualified clinicians and authorized medical authorities can perform evaluations or issue certificates."
+    },
+    {
+      "q": "Where can I read official Indian education/disability references?",
+      "a": "Check official portals such as NCERT/CIET inclusion pages (ciet.ncert.gov.in) and your education board's official circulars."
+    }
+  ],
+  "related_tool": { "label": "Generate a Respectful School Request Letter", "href": "../letter.html" }
+}

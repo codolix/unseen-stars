@@ -1,0 +1,55 @@
+{
+  "project": "Unseen Stars",
+  "license": "MIT",
+  "verified_sources_required": true,
+  "helplines": [
+    {
+      "id": "india-tele-manas",
+      "region": "India",
+      "name": "Tele-MANAS",
+      "authority": "Ministry of Health & Family Welfare, Government of India",
+      "numbers": [
+        "14416",
+        "1-800-891-4416"
+      ],
+      "hours": "24x7",
+      "free": true,
+      "languages": [
+        "English",
+        "Hindi",
+        "20 regional languages"
+      ],
+      "official_url": "https://telemanas.mohfw.gov.in/"
+    },
+    {
+      "id": "india-childline-1098",
+      "region": "India",
+      "name": "Child Helpline 1098",
+      "authority": "Ministry of Women & Child Development, Government of India",
+      "numbers": [
+        "1098"
+      ],
+      "hours": "24x7",
+      "free": true,
+      "languages": [
+        "English",
+        "Hindi",
+        "Regional languages"
+      ],
+      "official_url": "https://wcd.gov.in/child/child-helpline"
+    },
+    {
+      "id": "global-find-a-helpline",
+      "region": "Global",
+      "name": "Find A Helpline",
+      "authority": "ThroughLine / Verified Helpline Directory",
+      "numbers": [],
+      "hours": "Directory available 24x7",
+      "free": true,
+      "languages": [
+        "Multiple languages worldwide"
+      ],
+      "official_url": "https://findahelpline.com/"
+    }
+  ]
+}

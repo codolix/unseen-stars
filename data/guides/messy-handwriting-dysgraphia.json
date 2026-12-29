@@ -1,0 +1,35 @@
+{
+  "slug": "messy-handwriting-dysgraphia",
+  "category": "Writing & Motor Effort",
+  "title": "Messy Handwriting, Hand Pain & Slow Copying — Before Calling It Carelessness",
+  "hi_title": "गंदी हैंडराइटिंग, हाथ में दर्द और बोर्ड से न उतार पाना",
+  "meta_description": "Why some bright students struggle with handwriting, tight pencil grips, and copying from the board — plus gentle classroom adjustments inspired by dysgraphia awareness.",
+  "keywords": ["messy handwriting child", "hand pain writing", "dysgraphia signs India", "slow copying blackboard"],
+  "summary": "When a child speaks brilliant ideas out loud yet writes tiny, uneven, or painful answers, the barrier is often written-output fatigue — not lack of effort.",
+  "hi_summary": "जब बच्चा बोलकर शानदार जवाब देता है लेकिन लिखने में थक जाता है या लिखावट बिखरी रहती है, तो वह लापरवाही नहीं बल्कि लिखने की थकान हो सकती है।",
+  "myth": "Her handwriting is terrible only because she rushes and refuses to try.",
+  "reality": "Writing requires posture, vision tracking, spelling, spacing, and fine-motor finger strength all at the same moment. For some students, copying one page causes real physical discomfort.",
+  "steps": [
+    "Switch from thin wooden pencils to a soft foam pencil grip or wider triangular pencil.",
+    "Break writing into 5–8 minute bursts instead of demanding 3 full pages at once.",
+    "Allow the student to share ideas verbally first, then capture only short bullet points.",
+    "Offer printed summaries or photo notes for long blackboard chapters so homework focuses on learning, not copying endurance."
+  ],
+  "hi_steps": [
+    "पतली पेंसिल की जगह नरम फोम ग्रिप या मोटी तिकोनी पेंसिल आज़माएँ।",
+    "एक साथ 3 पन्ने लिखवाने के बजाय 5–8 मिनट के छोटे हिस्से बनाएँ।",
+    "पहले बच्चे को बोलकर जवाब बताने दें, फिर केवल मुख्य बिंदु लिखने कहें।",
+    "लंबे पाठ के लिए प्रिंटेड या फ़ोटो नोट्स देने से बच्चा रटने के बजाय समझने पर ध्यान दे पाता है।"
+  ],
+  "faqs": [
+    {
+      "q": "Who can evaluate persistent writing fatigue and messy handwriting?",
+      "a": "Start with a pediatrician to rule out joint or vision issues, then consider asking an occupational therapist or special educator about fine-motor and written-expression support."
+    },
+    {
+      "q": "Does banning art or play help improve handwriting?",
+      "a": "No. Drawing, clay play, and crafts actually strengthen the very hand muscles needed for comfortable writing while protecting confidence."
+    }
+  ],
+  "related_tool": { "label": "Draft a Calm Note to the Teacher", "href": "../letter.html" }
+}

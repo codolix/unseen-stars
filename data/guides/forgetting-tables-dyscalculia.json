@@ -1,0 +1,35 @@
+{
+  "slug": "forgetting-tables-dyscalculia",
+  "category": "Numbers & Math",
+  "title": "Forgets Multiplication Tables After Hours of Tuition — Understanding Math Struggles",
+  "hi_title": "घंटों ट्यूशन के बाद भी पहाड़े भूल जाना और गणित का डर",
+  "meta_description": "Why a child can forget tables or mix up + and - even after heavy tuition, and how visual math tools help more than scolding.",
+  "keywords": ["child forgets tables", "dyscalculia India", "math anxiety students", "mixes up plus minus signs"],
+  "summary": "Repeatedly drilling math facts without visual meaning often increases panic. Some students genuinely struggle with number sense and sequencing despite strong everyday reasoning.",
+  "hi_summary": "बिना चित्र या समझ के बार-बार पहाड़े रटवाना डर बढ़ाता है। कई बच्चे रोज़मर्रा की सोच में तेज़ होते हैं, लेकिन संख्याओं के क्रम और चिह्नों में अटक जाते हैं।",
+  "myth": "He remembers cricket scores and song lyrics, so forgetting math tables is pure stubbornness.",
+  "reality": "Remembering stories or songs uses different memory pathways than holding abstract numbers, signs (+, -, ×), and multi-step columns in working memory under exam pressure.",
+  "steps": [
+    "Teach with real objects (coins, pulses, blocks, number lines) before moving to abstract worksheets.",
+    "Use squared graph paper so tens and ones columns align automatically.",
+    "Highlight operation signs (+, −, ×, ÷) in different colors before starting a page.",
+    "Check whether a word problem is blocked by reading difficulty rather than math reasoning."
+  ],
+  "hi_steps": [
+    "वर्कशीट से पहले असली चीज़ों (सिक्के, दाल के दाने, ब्लॉक्स या नंबर लाइन) से समझाएँ।",
+    "अंकों को सीधी लाइन में रखने के लिए चौखाने (ग्राफ़) पेपर दें।",
+    "सवाल शुरू करने से पहले +, −, ×, ÷ के निशानों को अलग रंग से हल्का मार्क करें।",
+    "जाँचें कि बच्चा गणित में अटक रहा है या हिंदी/अंग्रेज़ी का प्रश्न पढ़ने में।"
+  ],
+  "faqs": [
+    {
+      "q": "Should I stop math drills during a meltdown?",
+      "a": "Yes. An anxious brain cannot store number facts. Take a calm break and return later with one visual example instead of ten timed sums."
+    },
+    {
+      "q": "Are math difficulties covered under India's RPwD Act?",
+      "a": "Dyscalculia is recognized under Specific Learning Disabilities (SLD) in India's RPwD Act, 2016. Formal assessment must be carried out by qualified professionals."
+    }
+  ],
+  "related_tool": { "label": "Try the 3-Minute Check-in", "href": "../index.html#check-in" }
+}

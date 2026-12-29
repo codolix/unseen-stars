@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calm Parent-to-Teacher Letter Builder (EN/HI) | Unseen Stars</title>
+  <meta name="description" content="Generate a respectful, empathetic English or Hindi message to a class teacher, school counselor, or relative explaining a student's learning or exam challenges without blame." />
+  <link rel="canonical" href="https://codolix.github.io/unseen-stars/letter.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Calm Parent-to-Teacher Letter Builder — Unseen Stars" />
+  <meta property="og:description" content="Turn difficult conversations with teachers, counselors, or family into calm, respectful English or Hindi notes. 100% private in your browser." />
+  <meta property="og:url" content="https://codolix.github.io/unseen-stars/letter.html" />
+  <meta property="og:image" content="https://codolix.github.io/unseen-stars/assets/og-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="var(--brand)"/>
+          <path d="M32 11 L37.2 26.8 L53 32 L37.2 37.2 L32 53 L26.8 37.2 L11 32 L26.8 26.8 Z" fill="var(--star)"/>
+        </svg>
+        <span>Unseen Stars</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./reader.html">Reading Studio</a></li>
+          <li><a href="./letter.html" aria-current="page">Letter Builder</a></li>
+          <li><a href="./guides/index.html">Guides</a></li>
+          <li><a href="./index.html#helplines">Helplines</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Calm Parent-to-Teacher Letter Builder</h1>
+        <p class="section-sub">
+          Not sure how to speak up without sounding confrontational? Pick what you have noticed and generate a warm, respectful note ready for WhatsApp, email, or printing. Everything stays inside your browser.
+        </p>
+      </div>
+
+      <div class="letter-layout">
+        <form id="letter-form" class="studio-controls">
+          <div class="control-block">
+            <label for="letter-recipient">Who is this note for?</label>
+            <select id="letter-recipient">
+              <option value="teacher">Class Teacher / Subject Teacher</option>
+              <option value="counselor">School Counselor / Principal</option>
+              <option value="family">Family Member / Relative</option>
+            </select>
+          </div>
+
+          <div class="control-block">
+            <label for="letter-lang">Message language</label>
+            <select id="letter-lang">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी (Hindi)</option>
+            </select>
+          </div>
+
+          <div class="control-block">
+            <label for="student-name">Student's first name (optional, never saved)</label>
+            <input type="text" id="student-name" maxlength="40" placeholder="e.g., Aarav / Ananya" autocomplete="off" />
+          </div>
+
+          <fieldset class="compact-fieldset control-block">
+            <legend>Patterns we have noticed</legend>
+            <div class="checkbox-stack">
+              <label class="check-row"><input type="checkbox" name="pattern" value="reading" checked /><span>Reading aloud feels tiring or slow</span></label>
+              <label class="check-row"><input type="checkbox" name="pattern" value="writing" checked /><span>Hand pain or struggle copying from the board</span></label>
+              <label class="check-row"><input type="checkbox" name="pattern" value="math" /><span>Confusion with tables or +, −, × signs</span></label>
+              <label class="check-row"><input type="checkbox" name="pattern" value="anxiety" /><span>Visible stress, tears, or fear around tests</span></label>
+              <label class="check-row"><input type="checkbox" name="pattern" value="focus" /><span>Losing track of multi-step instructions or noise overload</span></label>
+            </div>
+          </fieldset>
+
+          <div class="control-block">
+            <label for="student-strengths">What this child loves or does well</label>
+            <input type="text" id="student-strengths" maxlength="100" value="drawing, storytelling, and helping friends" />
+          </div>
+
+          <fieldset class="compact-fieldset control-block">
+            <legend>Gentle support we'd love to explore</legend>
+            <div class="checkbox-stack">
+              <label class="check-row"><input type="checkbox" name="ask" value="oral" checked /><span>Occasional oral checks to verify understanding</span></label>
+              <label class="check-row"><input type="checkbox" name="ask" value="no_public" checked /><span>Avoid unprepared public reading-aloud</span></label>
+              <label class="check-row"><input type="checkbox" name="ask" value="extra_time" /><span>A few extra minutes during timed writing tasks</span></label>
+              <label class="check-row"><input type="checkbox" name="ask" value="meeting" checked /><span>A brief 10-minute calm conversation together</span></label>
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="letter-preview-wrap" aria-label="Generated letter preview">
+          <div class="report-header">
+            <h2 style="font-size:1.3rem;margin:0;">Ready-to-share note</h2>
+            <div class="report-actions no-print">
+              <button type="button" id="btn-copy-letter" class="btn btn-primary btn-sm">Copy message</button>
+              <button type="button" id="btn-print-letter" class="btn btn-secondary btn-sm">Print</button>
+            </div>
+          </div>
+          <pre id="letter-output" class="letter-paper"></pre>
+          <p id="letter-status" class="live-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Unseen Stars</strong>
+        <p class="footer-copy">Zero-data communication aid · Non-clinical educational awareness</p>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./reader.html">Reading Studio</a>
+        <a href="./guides/index.html">Guides</a>
+        <a href="https://github.com/codolix/unseen-stars" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./letter.js" defer></script>
+</body>
+</html>
