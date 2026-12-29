@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440" role="img" aria-labelledby="hero-ill-title">
+  <title id="hero-ill-title">An open notebook releasing paper birds and warm stars under a calm twilight sky</title>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A3A4A"/>
+      <stop offset="58%" stop-color="#1F5E6B"/>
+      <stop offset="100%" stop-color="#2E6F52"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="56%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#F8D88B" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E7B356" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1F5E6B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EDE5D6"/>
+    </linearGradient>
+    <linearGradient id="paper-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E5DAC5"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        @keyframes twinkle {
+          0%, 100% { opacity: 0.95; transform: scale(1); }
+          50% { opacity: 0.55; transform: scale(0.92); }
+        }
+        .twinkle-a { transform-origin: 280px 140px; animation: twinkle 4.2s ease-in-out infinite; }
+        .twinkle-b { transform-origin: 186px 112px; animation: twinkle 5.1s ease-in-out 0.8s infinite; }
+        .twinkle-c { transform-origin: 392px 104px; animation: twinkle 3.8s ease-in-out 1.4s infinite; }
+      }
+    </style>
+  </defs>
+
+  <rect width="560" height="440" rx="28" fill="url(#sky)"/>
+  <rect width="560" height="440" rx="28" fill="url(#halo)"/>
+
+  <!-- Subtle distant constellations -->
+  <g stroke="#FAF8F4" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="4 6" fill="none">
+    <path d="M108 168 L186 112 L280 140 L392 104 L452 172"/>
+    <path d="M280 140 L330 226"/>
+    <path d="M280 140 L214 218"/>
+  </g>
+
+  <!-- Floating stars rising from notebook -->
+  <g class="twinkle-a">
+    <path d="M280 86 L290 116 L320 126 L290 136 L280 166 L270 136 L240 126 L270 116 Z" fill="#F8D88B"/>
+  </g>
+  <g class="twinkle-b">
+    <path d="M186 92 L191.5 106.5 L206 112 L191.5 117.5 L186 132 L180.5 117.5 L166 112 L180.5 106.5 Z" fill="#FAF8F4"/>
+  </g>
+  <g class="twinkle-c">
+    <path d="M392 84 L397 99 L412 104 L397 109 L392 124 L387 109 L372 104 L387 99 Z" fill="#F4C15D"/>
+  </g>
+
+  <!-- Small ambient stars -->
+  <circle cx="108" cy="168" r="4" fill="#FAF8F4" opacity="0.8"/>
+  <circle cx="452" cy="172" r="4.5" fill="#F8D88B" opacity="0.85"/>
+  <circle cx="142" cy="240" r="3" fill="#F4C15D" opacity="0.72"/>
+  <circle cx="426" cy="244" r="3" fill="#FAF8F4" opacity="0.75"/>
+  <circle cx="214" cy="218" r="5" fill="#F8D88B" opacity="0.9"/>
+  <circle cx="330" cy="226" r="4.5" fill="#FAF8F4" opacity="0.88"/>
+  <circle cx="318" cy="64" r="2.5" fill="#FAF8F4" opacity="0.65"/>
+  <circle cx="238" cy="72" r="2.5" fill="#F4C15D" opacity="0.7"/>
+
+  <!-- Uplifting arc trail representing growth & creativity -->
+  <path d="M280 302 C258 262, 232 238, 214 218" fill="none" stroke="#F8D88B" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 7" opacity="0.65"/>
+  <path d="M280 302 C302 266, 316 248, 330 226" fill="none" stroke="#FAF8F4" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 7" opacity="0.6"/>
+  <path d="M280 296 L280 178" fill="none" stroke="#F8D88B" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8" opacity="0.5"/>
+
+  <!-- Open gentle notebook at the base -->
+  <g transform="translate(280, 326)">
+    <!-- Soft shadow -->
+    <ellipse cx="0" cy="48" rx="146" ry="18" fill="#0F2630" opacity="0.34"/>
+    <!-- Book cover base -->
+    <path d="M-156 26 Q-78 46 0 36 Q78 46 156 26 L148 36 Q78 56 0 46 Q-78 56 -148 36 Z" fill="#C87D1A"/>
+    <!-- Left page -->
+    <path d="M0 32 Q-76 40 -146 18 L-128 -26 Q-64 -10 0 -18 Z" fill="url(#paper-l)"/>
+    <!-- Right page -->
+    <path d="M0 32 Q76 40 146 18 L128 -26 Q64 -10 0 -18 Z" fill="url(#paper-r)"/>
+    <!-- Center spine -->
+    <line x1="0" y1="-18" x2="0" y2="33" stroke="#CBBFA8" stroke-width="2"/>
+    <!-- Gentle handwritten-like wavy lines (not rigid straight lines) -->
+    <g fill="none" stroke="#7A8B97" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M-108 -6 Q-72 0 -28 -4"/>
+      <path d="M-114 8 Q-68 14 -26 10"/>
+      <path d="M-118 22 Q-72 28 -30 24"/>
+      <path d="M26 -4 Q68 0 108 -6"/>
+      <path d="M26 10 Q68 14 114 8"/>
+      <path d="M30 24 Q72 28 118 22"/>
+    </g>
+    <!-- Small heart/star doodle on right page margin -->
+    <circle cx="94" cy="-2" r="4" fill="#C87D1A" opacity="0.65"/>
+  </g>
+
+  <!-- Subtle bottom label caption inside card -->
+  <text x="280" y="408" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.8" fill="#E8EEF0" opacity="0.82">EVERY MIND LEARNS DIFFERENTLY</text>
+</svg>
